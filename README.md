@@ -170,9 +170,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Acknowledgments
 
-- Diffusion model implementation is based on [Denoising Diffusion Probabilistic Models](https://github.com/CompVis/latent-diffusion)
+- Diffusion model implementation is based on [advdiff](https://github.com/EricDai0/advdiff/tree/main)
+- CL4SRec implementation adapted from [CL4SRec-pytorch](https://github.com/JamZheng/CL4SRec-pytorch)
 - BERT4Rec implementation adapted from [BERT4Rec-VAE-Pytorch](https://github.com/jaywonchung/BERT4Rec-VAE-Pytorch)
-- GRU4REC implementation from [GRU4Rec](https://github.com/hidasib/GRU4Rec)
+- GRU4Rec implementation from [GRU4Rec](https://github.com/hidasib/GRU4Rec)
 
 ## Contact
 
