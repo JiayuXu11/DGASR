@@ -47,7 +47,7 @@ raw_data/
 
 # Outputs
 attack_outputs/
-evaluation/poisoned_data/
+# evaluation/poisoned_data/
 evaluation/results/
 logs/
 outputs/
